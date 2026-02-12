@@ -1,4 +1,4 @@
-package nan
+package nanx
 
 import "google.golang.org/protobuf/types/known/timestamppb"
 
