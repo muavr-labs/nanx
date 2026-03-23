@@ -12,7 +12,7 @@ import (
 
 func init() {
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullBool",
+		"nanx.NullBool",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -22,7 +22,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullBool",
+		"nanx.NullBool",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullBool)(ptr))
 
@@ -39,7 +39,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullFloat32",
+		"nanx.NullFloat32",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -49,7 +49,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullFloat32",
+		"nanx.NullFloat32",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullFloat32)(ptr))
 
@@ -66,7 +66,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullFloat64",
+		"nanx.NullFloat64",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -76,7 +76,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullFloat64",
+		"nanx.NullFloat64",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullFloat64)(ptr))
 
@@ -93,7 +93,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullInt",
+		"nanx.NullInt",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -103,7 +103,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullInt",
+		"nanx.NullInt",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullInt)(ptr))
 
@@ -120,7 +120,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullInt8",
+		"nanx.NullInt8",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -130,7 +130,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullInt8",
+		"nanx.NullInt8",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullInt8)(ptr))
 
@@ -147,7 +147,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullInt16",
+		"nanx.NullInt16",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -157,7 +157,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullInt16",
+		"nanx.NullInt16",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullInt16)(ptr))
 
@@ -174,7 +174,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullInt32",
+		"nanx.NullInt32",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -184,7 +184,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullInt32",
+		"nanx.NullInt32",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullInt32)(ptr))
 
@@ -201,7 +201,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullInt64",
+		"nanx.NullInt64",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -211,7 +211,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullInt64",
+		"nanx.NullInt64",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullInt64)(ptr))
 
@@ -228,7 +228,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullString",
+		"nanx.NullString",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -238,7 +238,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullString",
+		"nanx.NullString",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullString)(ptr))
 
@@ -255,7 +255,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullTime",
+		"nanx.NullTime",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -278,7 +278,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullTime",
+		"nanx.NullTime",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullTime)(ptr))
 
@@ -295,7 +295,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullUint",
+		"nanx.NullUint",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -305,7 +305,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullUint",
+		"nanx.NullUint",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullUint)(ptr))
 
@@ -322,7 +322,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullUint8",
+		"nanx.NullUint8",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -332,7 +332,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullUint8",
+		"nanx.NullUint8",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullUint8)(ptr))
 
@@ -349,7 +349,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullUint16",
+		"nanx.NullUint16",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -359,7 +359,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullUint16",
+		"nanx.NullUint16",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullUint16)(ptr))
 
@@ -376,7 +376,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullUint32",
+		"nanx.NullUint32",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -386,7 +386,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullUint32",
+		"nanx.NullUint32",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullUint32)(ptr))
 
@@ -403,7 +403,7 @@ func init() {
 	)
 
 	jsoniter.RegisterTypeDecoderFunc(
-		"nan.NullUint64",
+		"nanx.NullUint64",
 		func(ptr unsafe.Pointer, iter *jsoniter.Iterator) {
 			if iter.ReadNil() {
 				return
@@ -413,7 +413,7 @@ func init() {
 		},
 	)
 	jsoniter.RegisterTypeEncoderFunc(
-		"nan.NullUint64",
+		"nanx.NullUint64",
 		func(ptr unsafe.Pointer, stream *jsoniter.Stream) {
 			t := *((*NullUint64)(ptr))
 
